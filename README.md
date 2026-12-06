@@ -2,8 +2,12 @@
 
 ### Self-Hosted Small Biological Model (SBM)
 Organically built🧑‍🔬, carbon-based🧬, water-cooled💧, ATP-powered🔥*Homo sapiens* for computational experiments💻, scientific utilities🧪, questionable software projects🧑‍💻and mysteriously reinvented wheels🛞.  
-Sometimes, things might even actually work in here.  
-Currently fishing for shells🐚 in the unfathomable sea of code (and bugs, sometimes).
+Sometimes, things might even actually work in here.
+
+### Current Status
+Warning: Undefined Behavior  
+Currently attempting to reproduce 🐙🐙 modeling work in papers.  
+The project "fishing for shells🐚 in the unfathomable sea of code (and bugs)" will restart in January.
 
 ### Technical Skills NOT Stacking up
 - Python: occasionally works
@@ -14,9 +18,6 @@ Currently fishing for shells🐚 in the unfathomable sea of code (and bugs, some
 - Biology: allegedly my major, not necessarily🔬
 - Guitar: technical (for real) finger motions🎸
 - ???
-
-### Current Status
-Warning: Undefined Behavior
 
 ### Being Useless on GitHub
 [![Stationarios's GitHub stats](https://github-stats-extended.vercel.app/api?username=Stationarios)](https://github.com/stats-organization/github-stats-extended)
