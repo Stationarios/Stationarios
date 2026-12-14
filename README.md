@@ -1,13 +1,14 @@
-## Good morning, good evening and good night 👋
+## Self-Hosted Small Biological Model (SBM)
 
-### Self-Hosted Small Biological Model (SBM)
+### Overview
 Organically built🧑‍🔬, carbon-based🧬, water-cooled💧, ATP-powered🔥*Homo sapiens* for computational experiments💻, scientific utilities🧪, questionable software projects🧑‍💻and mysteriously reinvented wheels🛞.  
 Sometimes, things might even actually work in here.
 
 ### Current Status
 Warning: Undefined Behavior  
 Currently attempting to reproduce 🐙🐙 modeling work in papers.  
-The project "fishing for shells🐚 in the unfathomable sea of code (and bugs)" will restart in January.
+The project "fishing for shells🐚 in the unfathomable sea of code (and bugs)" will restart in January.  
+Personal website to be launched soooooon...?
 
 ### Technical Skills NOT Stacking up
 - Python: occasionally works
@@ -31,7 +32,6 @@ The author has too many interests competing for limited computational resources.
 
 ### Contact Information
 contact at ygguobio@gmail.com  
-(Additional comment by the author: It's likely that I would respond, but firstly, it's rather unlikely that anyone would mail.)
 
 
 <!--
