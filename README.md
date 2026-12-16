@@ -16,6 +16,7 @@ Personal website to be launched soooooon...?
 - Markdown: occasionally in format
 - Git: occasionally recoverable
 - Linux: enjoying penguin life🐧
+- Frontend design: a complete disaster
 - Biology: allegedly my major, not necessarily🔬
 - Guitar: technical (for real) finger motions🎸
 - ???
