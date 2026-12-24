@@ -1,7 +1,7 @@
 ## ~Self-Hosted Small Biological Model (SBM)~
 ## Self-Hosted Suspiciously Large Biological Model (SLBM) v2006
 
-### Overview
+### Technical Report Overview
 An organically built🧑‍🔬, carbon-based🧬, water-cooled💧, ATP-powered🔥frontier embodied intelligence model🤖 called *Homo sapiens*.🤹🤹🤹  
 - **Architecture:** Undisclosed.
 - **Estimated Parameters:** At least **100T**, depending on how you count synapses.
