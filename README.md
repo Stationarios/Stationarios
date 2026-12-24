@@ -1,25 +1,43 @@
-## Self-Hosted Small Biological Model (SBM)
+## ~Self-Hosted Small Biological Model (SBM)~
+## Self-Hosted Suspiciously Large Biological Model (SLBM) v2006
 
 ### Overview
-Organically built🧑‍🔬, carbon-based🧬, water-cooled💧, ATP-powered🔥*Homo sapiens* for computational experiments💻, scientific utilities🧪, questionable software projects🧑‍💻and mysteriously reinvented wheels🛞.  
-Sometimes, things might even actually work in here.
+An organically built🧑‍🔬, carbon-based🧬, water-cooled💧, ATP-powered🔥frontier embodied intelligence model🤖 called *Homo sapiens*.🤹🤹🤹  
+- **Architecture:** Undisclosed.
+- **Estimated Parameters:** At least **100T**, depending on how you count synapses.
+- **Weight Availability:** Unavailable even to the internal training team.
+- **Pretraining:** About **20 years** of reality.
+- **Training Data:** **~1B language tokens** and an unreasonable amount of multimodal data.
+- **Data Collection:** Continuous, largely unsupervised, occasionally against my will.
+- **Data Augmentation:** Dreaming.
+- **Inference Power:** Approximately **20W** (neural subsystem only).
+- **Benchmark Results:** Of questionable reliability.
+- **Reproducibility:** Biologically possible, computationally infeasible.
+- **Native Modalities:** Vision, audio, touch, gustation, olfaction, proprioception and existential dread.
+- **Capabilities:** Eat, sleep, code, repeat.
+- **Model Availability:** Limited research preview. Please contact for more information.
+- **Pricing:** Negotiable. Accepts potatoes🥔.
+- **License:** All rights reserved.
+
+*Currently being fine-tuned by the university team for enhanced performance.*🧑‍🎓  
+*Unfortunately, this model requires eight hours of scheduled maintenance per day. Please wait until the model is back online.*  
+*Newer generations are currently undergoing compulsory education and are not available for inference.*
 
 ### Current Status
 Warning: Undefined Behavior  
-Currently attempting to reproduce 🐙🐙 modeling work in papers.  
-The project "fishing for shells🐚 in the unfathomable sea of code (and bugs)" will restart in January.  
-Personal website to be launched soooooon...?
+Surviving winter and exams.
 
 ### Technical Skills NOT Stacking up
-- Python: occasionally works
-- C/C++: occasionally compiles
-- Markdown: occasionally in format
-- Git: occasionally recoverable
-- Linux: enjoying penguin life🐧
-- Frontend design: a complete disaster
-- Biology: allegedly my major, not necessarily🔬
-- Guitar: technical (for real) finger motions🎸
-- ???
+|skills|status|
+|---|---|
+|Python|occasionally works|
+|C/C++|occasionally compiles|
+|Markdown|occasionally renders|
+|Linux|enjoying penguin life🐧|
+|Frontend design|a complete disaster|
+|Biology|allegedly my major?🔬|
+|Guitar|technical (for real) finger motions🎸|
+|???|???|
 
 ### Being Useless on GitHub
 [![Stationarios's GitHub stats](https://github-stats-extended.vercel.app/api?username=Stationarios)](https://github.com/stats-organization/github-stats-extended)
