@@ -19,7 +19,7 @@ An organically built🧑‍🔬, carbon-based🧬, water-cooled💧, ATP-powered
 - **Pricing:** Negotiable. Accepts potatoes🥔.
 - **License:** All rights reserved.
 
-*Currently being fine-tuned by the university team for enhanced performance.*🧑‍🎓  
+*Currently being fine-tuned by the university team for enhanced performance.* 🧑‍🎓  
 *Unfortunately, this model requires eight hours of scheduled maintenance per day. Please wait until the model is back online.*  
 *Newer generations are currently undergoing compulsory education and are not available for inference.*
 
